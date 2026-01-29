@@ -1,0 +1,15 @@
+# --- Python Internals ---
+__pycache__/
+*.pyc
+
+# --- Attack Results (The Loot) ---
+*.csv
+*.netxml
+*.kismet
+*.cap
+*.pcap
+handshake_*
+
+# --- Logs & System ---
+*.log
+.DS_Store
